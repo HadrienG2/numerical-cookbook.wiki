@@ -1,0 +1,5 @@
+This project uses a rolling release model: at any point in time, functionality in the master branch should have a stable interface, full unit test coverage, and overall be ready for use by the target audience. Meanwhile, development is to be done in topic branches, which will ultimately be merged in the master branch when they are ready.
+
+When we say stable interface, we mean that functionality should not be removed or see its interface semantics altered after it has been integrated in master. In general, such compatibility-breaking changes will be highly frowned upon and rejected, unless proven to be absolutely necessary to the continued survival of the project.
+
+Should the later happen, the current master branch will be forked into a stable, feature-frozen release branch, which will be kept around and maintained for a duration of one year. This will give users of the library some time to adjust to the compatibility-breaking changes.
