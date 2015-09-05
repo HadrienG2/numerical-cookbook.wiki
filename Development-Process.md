@@ -1,0 +1,9 @@
+As discussed in the [Release Model](release-model) section, development is to be carried out in topic branches, which are to be published either on the project repository itself or in a contributor-maintained fork. As we shall see in the remainder of this document, which option is chosen will be of little consequence in the context of this specific project.
+
+Now, let's define what constitutes a good topic branch \:
+
+* Topic branches should have a narrow, well-defined scope, so that they can be merged into master under a short timeframe (say, less than a month). For example, "Implement the entire ordinary differential equation chapter" is not a sufficiently narrow scope for a branch, while "Implement inversion of tridiagonal matrices" is fine.
+* Topic branches should ideally be one-man projects, so that their developer is able to both publish them online in order to receive feedback, and still rebase them when things go wrong. We believe that this model is preferable to the common alternatives of keeping development branches private or giving up on remote rebases altogether.
+* Topic branches should strive to remain up to date with respect to master changes. Whenever the developer of a topic branch is informed of a new branch being merged into master, he or she should strive to integrate the latest master commits into his branch as soon as reasonably possible.
+
+Following on the spirit of branches being one-man projects, a member of the project (initially the founder, but subjected to change later) will be in charge of the master branch. Only this person can make changes to the master branch, including merging completed topic branches. This person shall be known as the project manager (or benevolent dictator if you like), and is the person you will want to yell at if someday you wake up to find that master has been rebased (an emergency procedure which should only happen in case of extreme failure).
