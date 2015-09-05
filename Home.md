@@ -2,4 +2,6 @@ Welcome to the Numerical Cookbook wiki! This is the right place to learn more ab
 
 * [Project rationale](project-rationale)
 * [Library design](library-design)
+* [Release model](release-model)
+* [Development process](development-process)
 * [Implementation advice](implementation-advice)
